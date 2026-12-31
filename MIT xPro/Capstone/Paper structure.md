@@ -145,20 +145,16 @@ Okta
 
 
 
-# What specific defensive measures could have prevented these breaches or minimized their impact?
+Take-away questions
 
+What specific defensive measures could have prevented these breaches or minimized their impact?
 
 - technical controls
 - process improvements
 
-# What offensive security measures could have identified these vulnerabilities before they were exploited?
-
-Very little information regarding the details of the MGM employee 
-
-- Social engineering training and random spot-checks to 
-- 
+What offensive security measures could have identified these vulnerabilities before they were exploited?
 
 
-# What key lessons can we apply. to our own environment? How should we adjust our security strategies to address AI-enhanced threats?
+What key lessons can we apply to our own environment? How should we adjust our security strategies to address AI-enhanced threats?
 
 

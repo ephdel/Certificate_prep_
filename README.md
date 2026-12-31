@@ -8,5 +8,4 @@ My notes as I study for various certifications in the tech and IT spaces.
 - [ ] Docker Certified Associate (DCA)
 - [ ] Cisco CCNA
 - [ ] AWS
-- [ ] Microsoft Azure
 - [ ] Microsoft Certified: Azure Administrator Associate
