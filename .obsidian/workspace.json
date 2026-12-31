@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "9eefb885c18b804f",
+    "type": "split",
+    "children": [
+      {
+        "id": "7bb80a0c51788e79",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "33908f559a12c97f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COBOL/COBOL Notes.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "COBOL Notes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5e5ea3bc067a79e8",
+    "type": "split",
+    "children": [
+      {
+        "id": "3ec63caeb7b20d59",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "608c73290dda86e9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cc9fb536e6325b81",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5f8b6f46632718c0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "933547d5fed6711f",
+    "type": "split",
+    "children": [
+      {
+        "id": "2a0f93c6a6f6eb5a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c2f2aa1d8ce8c58f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "COBOL/COBOL Notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "e64eb716aa54cb05",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "COBOL/COBOL Notes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8887812a9d88dd45",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1ec6ecaddf2105b3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "04341a244ba25d10",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "COBOL/COBOL Notes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "33908f559a12c97f",
+  "lastOpenFiles": [
+    "resources/COBOL Courses/COBOL_1.6.4.png",
+    "resources/COBOL Courses/COBOL_1.6.5.png",
+    "resources/COBOL Courses/COBOL_1.6.7.png",
+    "resources/COBOL Courses/COBOL_1.6.6.png",
+    "resources/COBOL Courses/COBOL_1.6.2.png",
+    "resources/COBOL Courses/COBOL_1.6.3.png",
+    "resources/COBOL Courses/COBOL_1.6.1.png",
+    "resources/COBOL Courses/COBOL_1.6.8.png",
+    "resources/COBOL Courses",
+    "Untitled.md",
+    "resources/Pasted image 20261230195805.png",
+    "resources",
+    "macOS/Field Notes.md",
+    "resources/Pasted image 20261230195805 1.png"
+  ]
+}
